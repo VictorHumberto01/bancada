@@ -1,0 +1,63 @@
+window.bancada { background: none; box-shadow: none; border-radius: 0; }
+
+.item { padding: 4px; margin: 2px; border-radius: 12px; color: white; }
+.item label { font-size: 0.92em; font-weight: 500; text-shadow: 0 1px 2px rgb(0 0 0 / 70%); border-radius: 6px; padding: 0 3px; }
+.dark-text .item { color: rgb(0 0 0 / 85%); }
+.dark-text .item label { text-shadow: 0 1px 2px rgb(255 255 255 / 60%); }
+.item .art { padding: 4px; border-radius: 10px; }
+.item:hover .art { background: rgb(255 255 255 / 12%); }
+.item.selected .art { background: rgb(255 255 255 / 22%); }
+.item.selected > label:not(.count) { background: var(--accent-bg-color); color: var(--accent-fg-color); text-shadow: none; }
+.item.target .art { background: color-mix(in srgb, var(--accent-bg-color) 55%, transparent); }
+.item.cut { opacity: 0.5; }
+.picture { -gtk-icon-shadow: none; }
+.thumbnail { border-radius: 5px; box-shadow: 0 1px 4px rgb(0 0 0 / 45%); }
+
+.stack .count { font-size: 0.8em; opacity: 0.85; }
+.stack .pile-1 { transform: rotate(-7deg) translate(-4px, 1px); }
+.stack .pile-2 { transform: rotate(7deg) translate(4px, 1px); }
+.stack .chevron { opacity: 0; min-width: 28px; min-height: 28px; border-radius: 99px; background: var(--accent-bg-color); color: var(--accent-fg-color); transition: opacity 150ms; }
+.stack.open .chevron { opacity: 1; }
+.stack.open .picture { opacity: 0.45; }
+
+.rubberband { background: color-mix(in srgb, var(--accent-bg-color) 25%, transparent); border: 1px solid var(--accent-bg-color); border-radius: 6px; }
+
+.widget { margin: 6px; border-radius: 20px; background: color-mix(in srgb, var(--window-bg-color) 92%, transparent); color: var(--window-fg-color); box-shadow: 0 1px 3px rgb(0 0 0 / 25%), 0 2px 8px rgb(0 0 0 / 15%); }
+.widget .body { padding: 14px; }
+.widget.photos .body { padding: 0; }
+.widget.dragging { opacity: 0.85; box-shadow: 0 6px 20px rgb(0 0 0 / 40%); }
+.widget.target { box-shadow: 0 0 0 3px var(--accent-bg-color); }
+.widget .grip { opacity: 0; transition: opacity 150ms; }
+.widget:hover .grip { opacity: 0.45; }
+.widget .grip:hover { opacity: 0.9; }
+.widget .clock { font-weight: 800; }
+.widget calendar { border: none; background: none; }
+.widget calendar { font-size: 0.92em; padding: 0; }
+.widget calendar > grid > label.day-number { min-width: 24px; min-height: 24px; margin: 1px; padding: 1px; }
+.widget calendar > grid > label.day-name { padding: 0; }
+.widget label { line-height: 1.2; }
+.widget textview, .widget textview text { background: none; }
+.widget .soft { background: color-mix(in srgb, currentColor 7%, transparent); border-radius: 10px; min-height: 30px; }
+.widget .tile { padding: 4px; border-radius: 10px; font-weight: normal; }
+.widget .bare, .widget .bare:hover, .widget .bare:active { background: none; padding: 0; }
+.widget .pill-small { border-radius: 99px; padding: 3px 14px; }
+.widget .rating { padding: 3px 4px; border-radius: 10px; min-height: 26px; }
+.widget button.small { min-width: 24px; min-height: 24px; padding: 0; }
+.figure { border-radius: 8px; }
+.widget .done { text-decoration: line-through; opacity: 0.5; }
+.widget .habit { min-width: 24px; min-height: 24px; padding: 0; }
+.widget .habit:checked { background: var(--accent-bg-color); }
+.widget .control { min-width: 40px; min-height: 40px; padding: 0; }
+.widget .control:checked { background: var(--accent-bg-color); color: var(--accent-fg-color); }
+.widget .cover { border-radius: 12px; }
+.widget .cover-empty { background: color-mix(in srgb, currentColor 8%, transparent); }
+.widget.paper-yellow { background: #f8e45c; color: rgb(0 0 0 / 82%); }
+.widget.paper-green { background: #8ff0a4; color: rgb(0 0 0 / 82%); }
+.widget.paper-blue { background: #99c1f1; color: rgb(0 0 0 / 82%); }
+.widget.paper-pink { background: #f7a8c4; color: rgb(0 0 0 / 82%); }
+.widget.paper-purple { background: #dcb6e8; color: rgb(0 0 0 / 82%); }
+.widget-icon { padding: 8px; border-radius: 99px; background: color-mix(in srgb, var(--accent-bg-color) 18%, transparent); color: var(--accent-color); }
+
+.item.appear { animation: appear 180ms ease-out; }
+@keyframes appear { from { opacity: 0; transform: scale(0.8); } }
+.bancada :drop(active) { box-shadow: none; }

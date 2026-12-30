@@ -1,0 +1,1308 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 13:47-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/archives.js:31 app/archives.js:66 app/archives.js:154 app/menus.js:348
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: app/archives.js:51
+msgid "Archive"
+msgstr "Archivo comprimido"
+
+#: app/archives.js:52 app/menus.js:166 prefs.js:67
+msgid "Name"
+msgstr "Nombre"
+
+#: app/archives.js:54
+msgid "Format"
+msgstr "Formato"
+
+#: app/archives.js:57
+msgid "Password (optional)"
+msgstr "Contraseña (opcional)"
+
+#: app/archives.js:64
+msgid "Compress"
+msgstr "Comprimir"
+
+#: app/archives.js:67
+msgid "Create"
+msgstr "Crear"
+
+#: app/archives.js:77 app/menus.js:310
+msgid "Another item already has this name"
+msgstr "Ya existe un elemento con este nombre"
+
+#: app/archives.js:102
+#, javascript-format
+msgid "Compressing “%s”…"
+msgstr "Comprimiendo «%s»…"
+
+#: app/archives.js:104
+#, javascript-format
+msgid "“%s” created"
+msgstr "Se creó «%s»"
+
+#: app/archives.js:121
+#, javascript-format
+msgid "Extracting “%s”…"
+msgstr "Extrayendo «%s»…"
+
+#: app/archives.js:133
+#, javascript-format
+msgid "“%s” extracted"
+msgstr "Se extrajo «%s»"
+
+#: app/archives.js:144
+msgid "Password"
+msgstr "Contraseña"
+
+#: app/archives.js:150
+msgid "Password Required"
+msgstr "Se necesita contraseña"
+
+#: app/archives.js:151
+#, javascript-format
+msgid "“%s” is protected by a password."
+msgstr "«%s» está protegido con contraseña."
+
+#: app/archives.js:155
+msgid "Extract"
+msgstr "Extraer"
+
+#: app/arrange.js:5
+msgid "Images"
+msgstr "Imágenes"
+
+#: app/arrange.js:6
+msgid "PDFs"
+msgstr "PDF"
+
+#: app/arrange.js:7
+msgid "Documents"
+msgstr "Documentos"
+
+#: app/arrange.js:8
+msgid "Videos"
+msgstr "Vídeos"
+
+#: app/arrange.js:9
+msgid "Music"
+msgstr "Música"
+
+#: app/arrange.js:10
+msgid "Archives"
+msgstr "Archivos comprimidos"
+
+#: app/arrange.js:11
+msgid "Applications"
+msgstr "Aplicaciones"
+
+#: app/arrange.js:12
+msgid "Other"
+msgstr "Otros"
+
+#: app/arrange.js:13
+msgid "Folders"
+msgstr "Carpetas"
+
+#: app/arrange.js:34
+msgid "Today"
+msgstr "Hoy"
+
+#: app/arrange.js:35 app/widgets/time.js:157
+msgid "Yesterday"
+msgstr "Ayer"
+
+#: app/arrange.js:36
+msgid "Last 7 Days"
+msgstr "7 días"
+
+#: app/arrange.js:37
+msgid "Last 30 Days"
+msgstr "30 días"
+
+#: app/arrange.js:38
+msgid "Earlier"
+msgstr "Más antiguos"
+
+#: app/desktop.js:208
+#, javascript-format
+msgid "Setup of %s imported: %d icon in place"
+msgid_plural "Setup of %s imported: %d icons in place"
+msgstr[0] "Configuración de %s importada: %d icono en su sitio"
+msgstr[1] "Configuración de %s importada: %d iconos en su sitio"
+
+#: app/desktop.js:283
+#, javascript-format
+msgid "%d widget does not fit at this scale"
+msgid_plural "%d widgets do not fit at this scale"
+msgstr[0] "%d widget no cabe en esta escala"
+msgstr[1] "%d widgets no caben en esta escala"
+
+#: app/desktop.js:296
+#, javascript-format
+msgid "%d more"
+msgid_plural "%d more"
+msgstr[0] "%d más"
+msgstr[1] "%d más"
+
+#: app/desktop.js:532
+msgid "There is no room for this widget"
+msgstr "No hay espacio para este widget"
+
+#: app/desktop.js:959
+msgid "Icons are arranged automatically. Turn off stacks and Keep Arranged to move them."
+msgstr "Los iconos se organizan automáticamente. Desactive las pilas y «Mantener organizado» para moverlos."
+
+#: app/files.js:98 prefs.js:72
+msgid "Home"
+msgstr "Carpeta personal"
+
+#: app/files.js:111 prefs.js:73
+msgid "Trash"
+msgstr "Papelera"
+
+#: app/icons.js:143
+#, javascript-format
+msgid "%s: %d item"
+msgid_plural "%s: %d items"
+msgstr[0] "%s: %d elemento"
+msgstr[1] "%s: %d elementos"
+
+#: app/menus.js:117 app/menus.js:174
+msgid "New Folder"
+msgstr "Carpeta nueva"
+
+#: app/menus.js:126
+msgid "There is no room for this size"
+msgstr "No hay espacio para este tamaño"
+
+#: app/menus.js:150
+#, javascript-format
+msgid "%s can be removed"
+msgstr "Ya se puede retirar %s"
+
+#: app/menus.js:150
+#, javascript-format
+msgid "“%s” unmounted"
+msgstr "«%s» desmontado"
+
+#: app/menus.js:162 prefs.js:64
+msgid "Off"
+msgstr "Desactivado"
+
+#: app/menus.js:163
+msgid "By Kind"
+msgstr "Por tipo"
+
+#: app/menus.js:164
+msgid "By Date Modified"
+msgstr "Por fecha de modificación"
+
+#: app/menus.js:167
+msgid "Date Modified"
+msgstr "Fecha de modificación"
+
+#: app/menus.js:168 prefs.js:68
+msgid "Kind"
+msgstr "Tipo"
+
+#: app/menus.js:169 prefs.js:38 prefs.js:68
+msgid "Size"
+msgstr "Tamaño"
+
+#: app/menus.js:175
+msgid "New Document"
+msgstr "Documento nuevo"
+
+#: app/menus.js:178
+msgid "Paste"
+msgstr "Pegar"
+
+#: app/menus.js:179
+msgid "Undo"
+msgstr "Deshacer"
+
+#: app/menus.js:182 prefs.js:63
+msgid "Stacks"
+msgstr "Pilas"
+
+#: app/menus.js:183
+msgid "Sort By"
+msgstr "Ordenar por"
+
+#: app/menus.js:184
+msgid "Keep Arranged"
+msgstr "Mantener organizado"
+
+#: app/menus.js:185 app/menus.js:276
+msgid "Add Widget…"
+msgstr "Añadir widget…"
+
+#: app/menus.js:188 app/menus.js:234
+msgid "Scripts"
+msgstr "Scripts"
+
+#: app/menus.js:189 app/widgets/shelf.js:32
+msgid "Open in Files"
+msgstr "Abrir en Archivos"
+
+#: app/menus.js:190
+msgid "Open in Terminal"
+msgstr "Abrir en una terminal"
+
+#: app/menus.js:193
+msgid "Change Background…"
+msgstr "Cambiar el fondo…"
+
+#: app/menus.js:194
+msgid "Display Settings"
+msgstr "Configuración de pantalla"
+
+#: app/menus.js:195
+msgid "Desktop Settings"
+msgstr "Configuración del escritorio"
+
+#: app/menus.js:206
+msgid "Close Stack"
+msgstr "Cerrar pila"
+
+#: app/menus.js:206
+msgid "Open Stack"
+msgstr "Abrir pila"
+
+#: app/menus.js:220
+msgid "Open"
+msgstr "Abrir"
+
+#: app/menus.js:221
+msgid "Open With"
+msgstr "Abrir con"
+
+#: app/menus.js:222
+msgid "Allow Launching…"
+msgstr "Permitir ejecución…"
+
+#: app/menus.js:225
+msgid "Cut"
+msgstr "Cortar"
+
+#: app/menus.js:225
+msgid "Copy"
+msgstr "Copiar"
+
+#: app/menus.js:227
+msgid "Rename…"
+msgstr "Renombrar…"
+
+#: app/menus.js:228
+msgid "Move to Trash"
+msgstr "Mover a la papelera"
+
+#: app/menus.js:232
+msgid "Compress…"
+msgstr "Comprimir…"
+
+#: app/menus.js:233
+msgid "Extract Here"
+msgstr "Extraer aquí"
+
+#: app/menus.js:238
+msgid "Empty Trash…"
+msgstr "Vaciar la papelera…"
+
+#: app/menus.js:240
+msgid "Eject"
+msgstr "Expulsar"
+
+#: app/menus.js:240
+msgid "Unmount"
+msgstr "Desmontar"
+
+#: app/menus.js:243
+msgid "Show in Files"
+msgstr "Mostrar en Archivos"
+
+#: app/menus.js:244
+msgid "Properties"
+msgstr "Propiedades"
+
+#: app/menus.js:256 prefs.js:39
+msgid "Small"
+msgstr "Pequeño"
+
+#: app/menus.js:256
+msgid "Medium"
+msgstr "Mediano"
+
+#: app/menus.js:256 prefs.js:39
+msgid "Large"
+msgstr "Grande"
+
+#: app/menus.js:272
+msgid "Scale of All Widgets"
+msgstr "Escala de todos los widgets"
+
+#: app/menus.js:274
+msgid "Edit Widget…"
+msgstr "Editar widget…"
+
+#: app/menus.js:275
+msgid "Remove Widget"
+msgstr "Quitar widget"
+
+#: app/menus.js:285
+msgid "Rename"
+msgstr "Renombrar"
+
+#: app/menus.js:306
+msgid "Names cannot contain “/”"
+msgstr "El nombre no puede contener «/»"
+
+#: app/menus.js:308
+msgid "This name is not allowed"
+msgstr "Este nombre no está permitido"
+
+#: app/menus.js:344
+msgid "Allow Launching?"
+msgstr "¿Permitir ejecución?"
+
+#: app/menus.js:345
+#, javascript-format
+msgid "“%s” is an application launcher. It can run any command on this computer, so only allow it if you know where it came from."
+msgstr "«%s» es un lanzador de aplicaciones. Puede ejecutar cualquier orden en este equipo, así que permítalo solo si sabe de dónde viene."
+
+#: app/menus.js:349
+msgid "Allow and Launch"
+msgstr "Permitir y abrir"
+
+#: app/menus.js:369
+msgid "Search widgets"
+msgstr "Buscar widgets"
+
+#: app/menus.js:381
+#, javascript-format
+msgid "Add %s"
+msgstr "Añadir %s"
+
+#: app/menus.js:403
+msgid "Add Widget"
+msgstr "Añadir widget"
+
+#: app/preview.js:39
+msgid "Previews need the “sushi” package"
+msgstr "La vista previa necesita el paquete «sushi»"
+
+#: app/weather.js:39
+msgid "Fog"
+msgstr "Niebla"
+
+#: app/weather.js:39
+msgid "Snow"
+msgstr "Nieve"
+
+#: app/weather.js:40
+msgid "Storm"
+msgstr "Tormenta"
+
+#: app/weather.js:40
+msgid "Rain"
+msgstr "Lluvia"
+
+#: app/widgets/anki.js:16
+msgid "Again"
+msgstr "Otra vez"
+
+#: app/widgets/anki.js:16
+msgid "Hard"
+msgstr "Difícil"
+
+#: app/widgets/anki.js:17
+msgid "Good"
+msgstr "Bien"
+
+#: app/widgets/anki.js:17
+msgid "Easy"
+msgstr "Fácil"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s s"
+msgstr "%s s"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s min"
+msgstr "%s min"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s h"
+msgstr "%s h"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s d"
+msgstr "%s d"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s mo"
+msgstr "%s mes"
+
+#: app/widgets/anki.js:24
+#, javascript-format
+msgid "%s y"
+msgstr "%s a"
+
+#: app/widgets/anki.js:108
+msgid "Show the hidden labels"
+msgstr "Mostrar las etiquetas ocultas"
+
+#: app/widgets/anki.js:126 app/widgets/anki.js:339 app/widgets/media.js:233
+msgid "Loading…"
+msgstr "Cargando…"
+
+#: app/widgets/anki.js:135
+msgid "Study a deck from Anki here"
+msgstr "Estudie aquí un mazo de Anki"
+
+#: app/widgets/anki.js:135 app/widgets/anki.js:167
+msgid "Choose Deck…"
+msgstr "Elegir mazo…"
+
+#: app/widgets/anki.js:167
+msgid "This deck is no longer in Anki"
+msgstr "Este mazo ya no está en Anki"
+
+#: app/widgets/anki.js:176
+#, javascript-format
+msgid "%d answer will be saved when you close Anki"
+msgid_plural "%d answers will be saved when you close Anki"
+msgstr[0] "%d respuesta se guardará al cerrar Anki"
+msgstr[1] "%d respuestas se guardarán al cerrar Anki"
+
+#: app/widgets/anki.js:182 app/widgets/anki.js:383
+msgid "Could not read the Anki collection"
+msgstr "No se pudo leer la colección de Anki"
+
+#: app/widgets/anki.js:182
+msgid "Try Again"
+msgstr "Reintentar"
+
+#: app/widgets/anki.js:192 app/widgets/daily.js:236
+msgid "All reviewed for today!"
+msgstr "¡Todo repasado por hoy!"
+
+#: app/widgets/anki.js:237 app/widgets/daily.js:261
+msgid "Show Answer"
+msgstr "Mostrar respuesta"
+
+#: app/widgets/anki.js:270 app/widgets/media.js:82
+msgid "Play"
+msgstr "Reproducir"
+
+#: app/widgets/anki.js:347
+msgid "Search decks"
+msgstr "Buscar mazos"
+
+#: app/widgets/anki.js:356
+msgid "Choose a Deck"
+msgstr "Elija un mazo"
+
+#: app/widgets/daily.js:12
+msgid "Default"
+msgstr "Predeterminado"
+
+#: app/widgets/daily.js:12
+msgid "Yellow"
+msgstr "Amarillo"
+
+#: app/widgets/daily.js:12
+msgid "Green"
+msgstr "Verde"
+
+#: app/widgets/daily.js:12
+msgid "Blue"
+msgstr "Azul"
+
+#: app/widgets/daily.js:13
+msgid "Pink"
+msgstr "Rosa"
+
+#: app/widgets/daily.js:13
+msgid "Purple"
+msgstr "Morado"
+
+#: app/widgets/daily.js:24 app/widgets/daily.js:28 app/widgets/daily.js:50
+#: app/widgets/daily.js:53 app/widgets/index.js:37
+msgid "Notes"
+msgstr "Notas"
+
+#: app/widgets/daily.js:45 app/widgets/time.js:571
+msgid "Title"
+msgstr "Título"
+
+#: app/widgets/daily.js:47
+msgid "Color"
+msgstr "Color"
+
+#: app/widgets/daily.js:66
+msgid "Remove finished tasks"
+msgstr "Quitar tareas terminadas"
+
+#: app/widgets/daily.js:70 app/widgets/index.js:36
+msgid "Tasks"
+msgstr "Tareas"
+
+#: app/widgets/daily.js:72
+msgid "New task"
+msgstr "Tarea nueva"
+
+#: app/widgets/daily.js:117
+msgid "Drink water"
+msgstr "Beber agua"
+
+#: app/widgets/daily.js:117
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#: app/widgets/daily.js:117
+msgid "Read"
+msgstr "Leer"
+
+#: app/widgets/daily.js:161
+#, javascript-format
+msgid "%d in a row"
+msgstr "%d seguidos"
+
+#: app/widgets/daily.js:191 app/widgets/index.js:38
+msgid "Habits"
+msgstr "Hábitos"
+
+#: app/widgets/daily.js:191
+msgid "New habit"
+msgstr "Hábito nuevo"
+
+#: app/widgets/daily.js:208 app/widgets/daily.js:311 app/widgets/daily.js:313
+#: app/widgets/index.js:40
+msgid "Flashcards"
+msgstr "Tarjetas de estudio"
+
+#: app/widgets/daily.js:231
+msgid "Create cards to study"
+msgstr "Cree tarjetas para estudiar"
+
+#: app/widgets/daily.js:232
+msgid "Add Cards…"
+msgstr "Añadir tarjetas…"
+
+#: app/widgets/daily.js:237
+msgid "Study Anyway"
+msgstr "Estudiar igualmente"
+
+#: app/widgets/daily.js:258
+msgid "Missed"
+msgstr "Fallé"
+
+#: app/widgets/daily.js:259
+msgid "Got It"
+msgstr "Acerté"
+
+#: app/widgets/daily.js:287
+msgid "Subject"
+msgstr "Materia"
+
+#: app/widgets/daily.js:288
+msgid "Question"
+msgstr "Pregunta"
+
+#: app/widgets/daily.js:289
+msgid "Answer"
+msgstr "Respuesta"
+
+#: app/widgets/daily.js:290
+msgid "Add Card"
+msgstr "Añadir tarjeta"
+
+#: app/widgets/daily.js:293
+msgid "Cards"
+msgstr "Tarjetas"
+
+#: app/widgets/daily.js:311
+msgid "New Card"
+msgstr "Tarjeta nueva"
+
+#: app/widgets/daily.js:331 app/widgets/daily.js:377 app/widgets/index.js:39
+msgid "Breathe"
+msgstr "Respirar"
+
+#: app/widgets/daily.js:337
+msgid "Click to start or stop"
+msgstr "Haga clic para empezar o parar"
+
+#: app/widgets/daily.js:362
+msgid "Breathe in"
+msgstr "Inhale"
+
+#: app/widgets/daily.js:362
+msgid "Hold"
+msgstr "Mantenga"
+
+#: app/widgets/daily.js:362
+msgid "Breathe out"
+msgstr "Exhale"
+
+#: app/widgets/dialogs.js:45
+#, javascript-format
+msgid "Remove %s"
+msgstr "Quitar %s"
+
+#: app/widgets/dialogs.js:73
+msgid "Choose a Folder"
+msgstr "Elija una carpeta"
+
+#: app/widgets/dialogs.js:87
+msgid "Search for a city"
+msgstr "Buscar una ciudad"
+
+#: app/widgets/dialogs.js:97
+msgid "Choose a City"
+msgstr "Elija una ciudad"
+
+#: app/widgets/index.js:15
+msgid "Time"
+msgstr "Tiempo"
+
+#: app/widgets/index.js:16
+msgid "Everyday"
+msgstr "Día a día"
+
+#: app/widgets/index.js:17
+msgid "Study and Focus"
+msgstr "Estudio y concentración"
+
+#: app/widgets/index.js:18
+msgid "Music and Photos"
+msgstr "Música y fotos"
+
+#: app/widgets/index.js:19
+msgid "Files and Apps"
+msgstr "Archivos y apps"
+
+#: app/widgets/index.js:20 app/widgets/index.js:49
+msgid "System"
+msgstr "Sistema"
+
+#: app/widgets/index.js:28
+msgid "Clock"
+msgstr "Reloj"
+
+#: app/widgets/index.js:28
+msgid "Time and date"
+msgstr "Hora y fecha"
+
+#: app/widgets/index.js:29
+msgid "Analog Clock"
+msgstr "Reloj analógico"
+
+#: app/widgets/index.js:29
+msgid "A dial with hands"
+msgstr "Una esfera con agujas"
+
+#: app/widgets/index.js:30 app/widgets/time.js:166
+msgid "World Clock"
+msgstr "Reloj mundial"
+
+#: app/widgets/index.js:30
+msgid "The time in other cities"
+msgstr "La hora en otras ciudades"
+
+#: app/widgets/index.js:31
+msgid "Calendar"
+msgstr "Calendario"
+
+#: app/widgets/index.js:31
+msgid "The day or the whole month"
+msgstr "El día o el mes entero"
+
+#: app/widgets/index.js:32
+msgid "Year Progress"
+msgstr "Progreso del año"
+
+#: app/widgets/index.js:32
+msgid "A dot for each day of the year"
+msgstr "Un punto por cada día del año"
+
+#: app/widgets/index.js:33
+msgid "Moon"
+msgstr "Luna"
+
+#: app/widgets/index.js:33
+msgid "Tonight’s phase and the next full moon"
+msgstr "La fase de hoy y la próxima luna llena"
+
+#: app/widgets/index.js:34 app/widgets/time.js:543 app/widgets/time.js:578
+msgid "Countdown"
+msgstr "Cuenta atrás"
+
+#: app/widgets/index.js:34
+msgid "Days until a date that matters"
+msgstr "Días hasta una fecha importante"
+
+#: app/widgets/index.js:35
+msgid "Weather"
+msgstr "El tiempo"
+
+#: app/widgets/index.js:35
+msgid "Now, the next hours and days"
+msgstr "Ahora, las próximas horas y días"
+
+#: app/widgets/index.js:36
+msgid "A list to check off"
+msgstr "Una lista para ir marcando"
+
+#: app/widgets/index.js:37
+msgid "Text saved as you type"
+msgstr "Texto guardado mientras escribe"
+
+#: app/widgets/index.js:38
+msgid "Mark each day and keep the streak"
+msgstr "Marque cada día y mantenga la racha"
+
+#: app/widgets/index.js:39
+msgid "A guided breathing break"
+msgstr "Una pausa de respiración guiada"
+
+#: app/widgets/index.js:40
+msgid "Study cards that return at the right time"
+msgstr "Tarjetas que vuelven en el momento justo"
+
+#: app/widgets/index.js:41
+msgid "Review a deck from the Anki app"
+msgstr "Repase un mazo de la aplicación Anki"
+
+#: app/widgets/index.js:42 app/widgets/time.js:509
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: app/widgets/index.js:42
+msgid "Rounds of focus and rest"
+msgstr "Rondas de concentración y descanso"
+
+#: app/widgets/index.js:43
+msgid "Stopwatch"
+msgstr "Cronómetro"
+
+#: app/widgets/index.js:43
+msgid "Time with laps"
+msgstr "Tiempo con vueltas"
+
+#: app/widgets/index.js:44
+msgid "Now Playing"
+msgstr "Sonando ahora"
+
+#: app/widgets/index.js:44
+msgid "Cover and controls of the current player"
+msgstr "Carátula y controles de lo que suena"
+
+#: app/widgets/index.js:45
+msgid "Photos"
+msgstr "Fotos"
+
+#: app/widgets/index.js:45
+msgid "Pictures from a folder, taking turns"
+msgstr "Imágenes de una carpeta, por turnos"
+
+#: app/widgets/index.js:46
+msgid "Folder"
+msgstr "Carpeta"
+
+#: app/widgets/index.js:46
+msgid "See and drop files without opening it"
+msgstr "Vea y suelte archivos sin abrirla"
+
+#: app/widgets/index.js:47
+msgid "Recent Files"
+msgstr "Archivos recientes"
+
+#: app/widgets/index.js:47
+msgid "What you opened last"
+msgstr "Lo último que abrió"
+
+#: app/widgets/index.js:48
+msgid "Favorite Apps"
+msgstr "Apps favoritas"
+
+#: app/widgets/index.js:48
+msgid "The apps pinned to your dock"
+msgstr "Las apps ancladas a su barra"
+
+#: app/widgets/index.js:49
+msgid "Processor, memory and disk"
+msgstr "Procesador, memoria y disco"
+
+#: app/widgets/index.js:50
+msgid "Network"
+msgstr "Red"
+
+#: app/widgets/index.js:50
+msgid "Download and upload speed"
+msgstr "Velocidad de bajada y subida"
+
+#: app/widgets/index.js:51
+msgid "Batteries"
+msgstr "Baterías"
+
+#: app/widgets/index.js:51
+msgid "This computer and Bluetooth devices"
+msgstr "Este equipo y dispositivos Bluetooth"
+
+#: app/widgets/index.js:52
+msgid "Quick Controls"
+msgstr "Controles rápidos"
+
+#: app/widgets/index.js:52
+msgid "Dark style, night light and more"
+msgstr "Estilo oscuro, luz nocturna y más"
+
+#: app/widgets/media.js:38
+msgid "Previous"
+msgstr "Anterior"
+
+#: app/widgets/media.js:40
+msgid "Next"
+msgstr "Siguiente"
+
+#: app/widgets/media.js:50
+msgid "Nothing playing"
+msgstr "No suena nada"
+
+#: app/widgets/media.js:82 app/widgets/time.js:393 app/widgets/time.js:503
+msgid "Pause"
+msgstr "Pausar"
+
+#: app/widgets/media.js:175
+msgid "No pictures in this folder"
+msgstr "No hay imágenes en esta carpeta"
+
+#: app/widgets/media.js:176
+msgid "Choose Folder…"
+msgstr "Elegir carpeta…"
+
+#: app/widgets/media.js:230
+msgid "See the weather in your city"
+msgstr "Vea el tiempo de su ciudad"
+
+#: app/widgets/media.js:230
+msgid "Choose City…"
+msgstr "Elegir ciudad…"
+
+#: app/widgets/media.js:259
+msgid "No connection to the weather service"
+msgstr "Sin conexión con el servicio del tiempo"
+
+#: app/widgets/media.js:307
+#, javascript-format
+msgid "Sunrise %s, sunset %s"
+msgstr "Amanecer %s, atardecer %s"
+
+#: app/widgets/power.js:81
+#, javascript-format
+msgid "%s does not report its battery"
+msgstr "%s no informa de su batería"
+
+#: app/widgets/power.js:82
+msgid "Left"
+msgstr "Izquierdo"
+
+#: app/widgets/power.js:82
+msgid "Right"
+msgstr "Derecho"
+
+#: app/widgets/power.js:82
+msgid "Case"
+msgstr "Estuche"
+
+#: app/widgets/power.js:103 app/widgets/power.js:105
+msgid "Computer"
+msgstr "Equipo"
+
+#: app/widgets/power.js:103 app/widgets/power.js:105
+msgid "Device"
+msgstr "Dispositivo"
+
+#: app/widgets/shelf.js:41
+msgid "Empty folder. Drop files here"
+msgstr "Carpeta vacía. Suelte archivos aquí"
+
+#: app/widgets/shelf.js:127
+msgid "Recent"
+msgstr "Recientes"
+
+#: app/widgets/shelf.js:173
+msgid "No recent files"
+msgstr "No hay archivos recientes"
+
+#: app/widgets/system.js:24
+msgid "Processor"
+msgstr "Procesador"
+
+#: app/widgets/system.js:24
+msgid "Memory"
+msgstr "Memoria"
+
+#: app/widgets/system.js:24
+msgid "Disk"
+msgstr "Disco"
+
+#: app/widgets/system.js:88
+#, javascript-format
+msgid "%s free"
+msgstr "%s libres"
+
+#: app/widgets/system.js:101
+msgid "Download"
+msgstr "Bajada"
+
+#: app/widgets/system.js:101
+msgid "Upload"
+msgstr "Subida"
+
+#: app/widgets/system.js:196
+msgid "No batteries found"
+msgstr "No se encontraron baterías"
+
+#: app/widgets/system.js:236
+msgid "Dark Style"
+msgstr "Estilo oscuro"
+
+#: app/widgets/system.js:238
+msgid "Night Light"
+msgstr "Luz nocturna"
+
+#: app/widgets/system.js:240
+msgid "Do Not Disturb"
+msgstr "No molestar"
+
+#: app/widgets/system.js:242
+msgid "Animations"
+msgstr "Animaciones"
+
+#: app/widgets/time.js:43
+msgid "%A, %B %-d"
+msgstr "%A, %-d de %B"
+
+#: app/widgets/time.js:102
+msgid "London"
+msgstr "Londres"
+
+#: app/widgets/time.js:102
+msgid "New York"
+msgstr "Nueva York"
+
+#: app/widgets/time.js:103
+msgid "Tokyo"
+msgstr "Tokio"
+
+#: app/widgets/time.js:103
+msgid "Sydney"
+msgstr "Sídney"
+
+#: app/widgets/time.js:156
+msgid "Same time"
+msgstr "Misma hora"
+
+#: app/widgets/time.js:157
+msgid "Tomorrow"
+msgstr "Mañana"
+
+#: app/widgets/time.js:164
+msgid "Add City…"
+msgstr "Añadir ciudad…"
+
+#: app/widgets/time.js:165
+msgid "Cities"
+msgstr "Ciudades"
+
+#: app/widgets/time.js:236
+#, javascript-format
+msgid "%d day left"
+msgid_plural "%d days left"
+msgstr[0] "Queda %d día"
+msgstr[1] "Quedan %d días"
+
+#: app/widgets/time.js:282
+msgid "New Moon"
+msgstr "Luna nueva"
+
+#: app/widgets/time.js:282
+msgid "Waxing Crescent"
+msgstr "Luna creciente"
+
+#: app/widgets/time.js:282
+msgid "First Quarter"
+msgstr "Cuarto creciente"
+
+#: app/widgets/time.js:282
+msgid "Waxing Gibbous"
+msgstr "Gibosa creciente"
+
+#: app/widgets/time.js:283
+msgid "Full Moon"
+msgstr "Luna llena"
+
+#: app/widgets/time.js:283
+msgid "Waning Gibbous"
+msgstr "Gibosa menguante"
+
+#: app/widgets/time.js:283
+msgid "Last Quarter"
+msgstr "Cuarto menguante"
+
+#: app/widgets/time.js:283
+msgid "Waning Crescent"
+msgstr "Luna menguante"
+
+#: app/widgets/time.js:286
+msgid "Full moon today"
+msgstr "Luna llena hoy"
+
+#: app/widgets/time.js:287
+#, javascript-format
+msgid "Full moon in %d day"
+msgid_plural "Full moon in %d days"
+msgstr[0] "Luna llena en %d día"
+msgstr[1] "Luna llena en %d días"
+
+#: app/widgets/time.js:341
+msgid "Lap"
+msgstr "Vuelta"
+
+#: app/widgets/time.js:346 app/widgets/time.js:417
+msgid "Reset"
+msgstr "Reiniciar"
+
+#: app/widgets/time.js:378
+#, javascript-format
+msgid "Lap %d"
+msgstr "Vuelta %d"
+
+#: app/widgets/time.js:393 app/widgets/time.js:503
+msgid "Start"
+msgstr "Iniciar"
+
+#: app/widgets/time.js:419
+msgid "Skip"
+msgstr "Saltar"
+
+#: app/widgets/time.js:473
+msgid "Focus finished"
+msgstr "Fin de la concentración"
+
+#: app/widgets/time.js:473
+msgid "Break finished"
+msgstr "Fin del descanso"
+
+#: app/widgets/time.js:474
+msgid "Time for a break"
+msgstr "Hora de un descanso"
+
+#: app/widgets/time.js:474
+msgid "Ready for another round?"
+msgstr "¿Listo para otra ronda?"
+
+#: app/widgets/time.js:500 app/widgets/time.js:510
+msgid "Focus"
+msgstr "Concentración"
+
+#: app/widgets/time.js:500 app/widgets/time.js:511
+msgid "Break"
+msgstr "Descanso"
+
+#: app/widgets/time.js:504
+#, javascript-format
+msgid "%d round finished"
+msgid_plural "%d rounds finished"
+msgstr[0] "%d ronda hecha"
+msgstr[1] "%d rondas hechas"
+
+#: app/widgets/time.js:509
+msgid "Minutes"
+msgstr "Minutos"
+
+#: app/widgets/time.js:539
+msgid "Count the days to something"
+msgstr "Cuente los días para algo"
+
+#: app/widgets/time.js:540
+msgid "Choose…"
+msgstr "Elegir…"
+
+#: app/widgets/time.js:566
+msgid "It is today!"
+msgstr "¡Es hoy!"
+
+#: app/widgets/time.js:567
+msgid "day to go"
+msgid_plural "days to go"
+msgstr[0] "día restante"
+msgstr[1] "días restantes"
+
+#: app/widgets/time.js:567
+msgid "day ago"
+msgid_plural "days ago"
+msgstr[0] "día atrás"
+msgstr[1] "días atrás"
+
+#: app/widgets/time.js:580
+msgid "Date"
+msgstr "Fecha"
+
+#: extension.js:79
+#, javascript-format
+msgid "%s found"
+msgstr "Se encontró %s"
+
+#: extension.js:80
+#, javascript-format
+msgid "Import its icon positions and settings and use Bancada instead? %s will be turned off, not uninstalled."
+msgstr "¿Importar las posiciones de los iconos y la configuración y usar Bancada en su lugar? %s se desactivará, no se desinstalará."
+
+#: extension.js:84
+msgid "Not now"
+msgstr "Ahora no"
+
+#: extension.js:86
+msgid "Import and replace"
+msgstr "Importar y reemplazar"
+
+#: prefs.js:37
+msgid "Icons"
+msgstr "Iconos"
+
+#: prefs.js:39
+msgid "Standard"
+msgstr "Estándar"
+
+#: prefs.js:40
+msgid "New icons start at"
+msgstr "Los iconos nuevos empiezan en"
+
+#: prefs.js:41
+msgid "Top left"
+msgstr "Esquina superior izquierda"
+
+#: prefs.js:41
+msgid "Top right"
+msgstr "Esquina superior derecha"
+
+#: prefs.js:42
+msgid "Bottom left"
+msgstr "Esquina inferior izquierda"
+
+#: prefs.js:42
+msgid "Bottom right"
+msgstr "Esquina inferior derecha"
+
+#: prefs.js:43
+msgid "Dark text"
+msgstr "Texto oscuro"
+
+#: prefs.js:43
+msgid "For light wallpapers"
+msgstr "Para fondos claros"
+
+#: prefs.js:59
+msgid "Scale"
+msgstr "Escala"
+
+#: prefs.js:59
+msgid "Does not change the icons"
+msgstr "No cambia los iconos"
+
+#: prefs.js:61
+msgid "Widgets"
+msgstr "Widgets"
+
+#: prefs.js:62
+msgid "Organization"
+msgstr "Organización"
+
+#: prefs.js:64
+msgid "By kind"
+msgstr "Por tipo"
+
+#: prefs.js:64
+msgid "By date modified"
+msgstr "Por fecha de modificación"
+
+#: prefs.js:65
+msgid "Group files into piles that open with a click"
+msgstr "Agrupa los archivos en pilas que se abren con un clic"
+
+#: prefs.js:66
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#: prefs.js:67
+msgid "Date modified"
+msgstr "Fecha de modificación"
+
+#: prefs.js:69
+msgid "Keep arranged"
+msgstr "Mantener organizado"
+
+#: prefs.js:69
+msgid "Icons cannot be moved freely"
+msgstr "Los iconos no se pueden mover libremente"
+
+#: prefs.js:71
+msgid "Show on the Desktop"
+msgstr "Mostrar en el escritorio"
+
+#: prefs.js:74
+msgid "External drives"
+msgstr "Unidades externas"
+
+#: prefs.js:75
+msgid "Network locations"
+msgstr "Ubicaciones de red"
+
+#: prefs.js:79
+msgid "Import"
+msgstr "Importar"
+
+#: prefs.js:81
+msgid "Import older setup"
+msgstr "Importar configuración anterior"
+
+#: prefs.js:82
+#, javascript-format
+msgid "Positions and settings from %s. If one of them is on, it will be turned off."
+msgstr "Posiciones y configuración de %s. Si alguna está activa, se desactivará."
+
+#: prefs.js:92
+msgid "Import requested"
+msgstr "Importación solicitada"
+
+#: prefs.js:94
+msgid "Other Extensions"
+msgstr "Otras extensiones"

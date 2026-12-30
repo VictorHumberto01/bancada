@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.bancada.size">
+    <value nick="small" value="0"/><value nick="standard" value="1"/><value nick="large" value="2"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.bancada.corner">
+    <value nick="top-left" value="0"/><value nick="top-right" value="1"/>
+    <value nick="bottom-left" value="2"/><value nick="bottom-right" value="3"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.bancada.stacks">
+    <value nick="none" value="0"/><value nick="kind" value="1"/><value nick="modified" value="2"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.bancada.sort">
+    <value nick="name" value="0"/><value nick="modified" value="1"/>
+    <value nick="kind" value="2"/><value nick="size" value="3"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.bancada" path="/org/gnome/shell/extensions/bancada/">
+    <key name="icon-size" enum="org.gnome.shell.extensions.bancada.size"><default>'standard'</default></key>
+    <key name="widget-scale" type="i"><range min="50" max="130"/><default>80</default><summary>Size of the widgets, in percent</summary></key>
+    <key name="start-corner" enum="org.gnome.shell.extensions.bancada.corner"><default>'top-left'</default></key>
+    <key name="stacks" enum="org.gnome.shell.extensions.bancada.stacks"><default>'none'</default></key>
+    <key name="sort-by" enum="org.gnome.shell.extensions.bancada.sort"><default>'name'</default></key>
+    <key name="keep-arranged" type="b"><default>false</default></key>
+    <key name="show-home" type="b"><default>true</default></key>
+    <key name="show-trash" type="b"><default>true</default></key>
+    <key name="show-volumes" type="b"><default>true</default></key>
+    <key name="show-network" type="b"><default>false</default></key>
+    <key name="dark-text" type="b"><default>false</default></key>
+    <key name="imported" type="b"><default>false</default><summary>An older setup was already looked for</summary></key>
+    <key name="legacy-declined" type="b"><default>false</default><summary>The user chose to keep the older extension</summary></key>
+    <key name="replace-legacy" type="b"><default>false</default><summary>Set by the preferences to replace the older extension</summary></key>
+  </schema>
+</schemalist>

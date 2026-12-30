@@ -1,0 +1,12 @@
+{
+  "uuid": "bancada@victorhumberto01.github.io",
+  "name": "Bancada",
+  "description": "Desktop icons with macOS-style stacks and libadwaita widgets. Imports the setup of older desktop icon extensions.",
+  "url": "https://github.com/VictorHumberto01/bancada",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.bancada",
+  "gettext-domain": "bancada",
+  "version-name": "1.4"
+}
